@@ -3,4 +3,5 @@
  2. Helpers for FTS
  3. CONTAINSTABLE
  4. Telerik and package fixes
+ 5. Search preferences
  6. Azure & Fuzzy
