@@ -4,4 +4,4 @@
  3. CONTAINSTABLE
  4. Telerik and package fixes
  5. Search preferences
- 6. Azure & Fuzzy
+ 6. Search Filters and Azure AI Architecture
