@@ -1,8 +1,8 @@
 # Content
-## 1. Full Text Search
-## 2. Helpers for FTS
-## 3. CONTAINSTABLE
-## 4. Telerik and package fixes
-## 5. Search preferences
-## 6. Search Filters and Azure AI Architecture
-## 7. B2B Similar items
+#### 1. Full Text Search
+#### 2. Helpers for FTS
+#### 3. CONTAINSTABLE
+#### 4. Telerik and package fixes
+#### 5. Search preferences
+#### 6. Search Filters and Azure AI Architecture
+#### 7. B2B Similar items
