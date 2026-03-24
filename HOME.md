@@ -6,3 +6,4 @@
 #### 5. Search preferences
 #### 6. Search Filters and Azure AI Architecture
 #### 7. B2B Similar items
+#### 8. Hangfire temporary fix
